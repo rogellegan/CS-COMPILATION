@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Sophia",
+        "age": 13,
+        "favorite_subject": "Math 2",
+        "favorite_color": "Green",
+        "favorite_song": "If I say I love you",
+        "school": "PSHS CVISC"
+    },
+    {
+        "name": "Chevy",
+        "age": 15,
+        "favorite_subject": "Computer Science",
+        "favorite_color": "Purple",
+        "favorite_song": "NA",
+        "school": "PSHS CVISC"
+    }
+]

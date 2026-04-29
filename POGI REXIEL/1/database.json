@@ -1,0 +1,124 @@
+{
+    "collections": {
+        "snacks": [
+            {
+                "snack_id": "1",
+                "name": "Piattos",
+                "category": "Chips",
+                "price": "10"
+            },
+            {
+                "snack_id": "2",
+                "name": "Nova",
+                "category": "Chips",
+                "price": "1245"
+            },
+            {
+                "snack_id": "3",
+                "name": "Oreo",
+                "category": "Cookies",
+                "price": "15"
+            },
+            {
+                "snack_id": "4",
+                "name": "Kitkat",
+                "category": "Chocolate",
+                "price": "25"
+            },
+            {
+                "snack_id": "5",
+                "name": "Skyflakes",
+                "category": "Crackers",
+                "price": "12"
+            }
+        ],
+        "students": [
+            {
+                "student_id": "1",
+                "first_name": "Alice",
+                "last_name": "Cruz",
+                "grade_level": "10"
+            },
+            {
+                "student_id": "2",
+                "first_name": "Brian",
+                "last_name": "Santos",
+                "grade_level": "9"
+            },
+            {
+                "student_id": "3",
+                "first_name": "Caria",
+                "last_name": "Reyes",
+                "grade_level": "10"
+            },
+            {
+                "student_id": "4",
+                "first_name": "David",
+                "last_name": "Lim",
+                "grade_level": "11"
+            },
+            {
+                "student_id": "5",
+                "first_name": "Ella",
+                "last_name": "Tan",
+                "grade_level": "10"
+            }
+        ],
+        "sales": [
+            {
+                "sale_id": "1",
+                "student_id": "1",
+                "snack_id": "1",
+                "quantity": "2",
+                "total_price": "40",
+                "date": "2026-03-14",
+                "day": "Saturday"
+            },
+            {
+                "sale_id": "2",
+                "student_id": "3",
+                "snack_id": "3",
+                "quantity": "1",
+                "total_price": "15",
+                "date": "2026-03-14",
+                "day": "Saturday"
+            },
+            {
+                "sale_id": "3",
+                "student_id": "2",
+                "snack_id": "2",
+                "quantity": "3",
+                "total_price": "54",
+                "date": "2026-03-15",
+                "day": "Sunday"
+            },
+            {
+                "sale_id": "4",
+                "student_id": "5",
+                "snack_id": "4",
+                "quantity": "1",
+                "total_price": "25",
+                "date": "2026-03-15",
+                "day": "Sunday"
+            },
+            {
+                "sale_id": "5",
+                "student_id": "1",
+                "snack_id": "1",
+                "quantity": "1",
+                "total_price": "20",
+                "date": "2026-03-16",
+                "day": "Monday"
+            },
+            {
+                "sale_id": "6",
+                "student_id": "4",
+                "snack_id": "5",
+                "quantity": "2",
+                "total_price": "24",
+                "date": "2026-03-16",
+                "day": "Monday"
+            }
+        ]
+    }
+}
